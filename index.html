@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Booking System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>📅 Professional Booking System</header>
+
+    <div class="container grid">
+      <!-- BOOKING -->
+      <div>
+        <h3>Client Booking</h3>
+        <form id="form">
+          <input id="name" placeholder="Client name" required />
+
+          <select id="service">
+            <option value="30">Consultation (30 min)</option>
+            <option value="45">Haircut (45 min)</option>
+            <option value="60">Therapy Session (60 min)</option>
+          </select>
+
+          <div class="calendar">
+            <strong>Select Date</strong>
+            <div class="days" id="days"></div>
+          </div>
+
+          <div class="slots" id="slots"></div>
+          <button>Book Appointment</button>
+        </form>
+      </div>
+
+      <!-- ADMIN -->
+      <div class="admin">
+        <h3>Admin Daily Schedule</h3>
+        <div id="adminList"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
